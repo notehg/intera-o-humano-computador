@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Life Through Creativity</title>
+  <link rel="stylesheet" href="estilo/login.css">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html"><img class="logo" src="imagens/logotipo_Life.png" alt="Logo Life"></a></li>
+      <li><a href="aprendizagem.html">Aprendizagem</a></li>
+      <li><a href="profissionais.html">Profissionais</a></li>
+      <li><a href="suporte.html">Suporte</a></li>
+      <li><a href="login.html" class="active">Login</a></li>
+    </ul>
+  </nav>
+
+   <!-- CONTEÚDO LOGIN / CADASTRO -->
+  <main class="login-container">
+    <div class="tab-buttons">
+      <button id="loginTab" class="active">Login</button>
+      <button id="cadastroTab">Cadastro</button>
+    </div>
+
+    <!-- Formulário Login -->
+    <form id="loginForm" class="form-active">
+      <label for="emailLogin">E-mail:</label>
+      <input type="email" id="emailLogin" name="emailLogin" placeholder="Digite seu e-mail" required>
+
+      <label for="passwordLogin">Senha:</label>
+      <input type="password" id="passwordLogin" name="passwordLogin" placeholder="Digite sua senha" required>
+
+      <button type="submit">Entrar</button>
+      <p class="msg-error" id="msgLoginError"></p>
+    </form>
+
+    <!-- Formulário Cadastro -->
+    <form id="cadastroForm">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+
+      <label for="emailCadastro">E-mail:</label>
+      <input type="email" id="emailCadastro" name="emailCadastro" placeholder="Digite seu e-mail" required>
+
+      <label for="senhaCadastro">Senha:</label>
+      <input type="password" id="senhaCadastro" name="senhaCadastro" placeholder="Digite sua senha" required>
+
+      <label for="senhaConfirm">Confirme a senha:</label>
+      <input type="password" id="senhaConfirm" name="senhaConfirm" placeholder="Repita sua senha" required>
+
+      <button type="submit">Cadastrar</button>
+      <p class="msg-error" id="msgCadastroError"></p>
+    </form>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+    <div class="rodape-container">
+      <div class="rodape-social">
+        <h3>Siga-nos</h3>
+        <div class="icones-sociais">
+          <a href="#"><img src="imagens/facebook.png" alt="Facebook"></a>
+          <a href="#"><img src="imagens/instagram.png" alt="Instagram"></a>
+          <a href="#"><img src="imagens/linkedin.png" alt="LinkedIn"></a>
+          <a href="#"><img src="imagens/youtube.png" alt="YouTube"></a>
+        </div>
+      </div>
+
+      <div class="rodape-parcerias">
+        <h3>Parcerias</h3>
+        <div class="logos-parcerias">
+          <img src="imagens/parceiro1.png" alt="Parceiro 1">
+          <img src="imagens/parceiro2.png" alt="Parceiro 2">
+          <img src="imagens/parceiro3.png" alt="Parceiro 3">
+        </div>
+      </div>
+    </div>
+
+    <div class="rodape-copy">
+      <p>© 2025 ConectaTech — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script/login.js"></script>
+</body>
+</html>

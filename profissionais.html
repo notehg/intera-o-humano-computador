@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life - Plataforma de Aprendizado</title>
+    <link rel="stylesheet" href="estilo/profissionais.css">
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html"><img class="logo" src="imagens/logotipo_Life.png" alt="Logo Life"></a></li>
+            <li><a href="aprendizado.html">Aprendizado</a></li>
+            <li><a href="profissionais.html">Profissionais</a></li>
+            <li><a href="suporte.html">Suporte</a></li>
+            <li><a href="login.html" class="login_nav">Login</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+  <main class="conteudo-profissionais">
+    <h1>Nossa Rede de Profissionais</h1>
+    <p>
+      Aqui você encontra educadores, terapeutas e mentores dedicados ao desenvolvimento humano.  
+      Explore nossos especialistas e agende uma sessão para impulsionar sua jornada de crescimento.
+    </p>
+
+    <!-- Seção de destaque -->
+    <section class="profissionais-grid">
+      <div class="prof-card">
+        <img src="imagens/prof1.jpg" alt="Profissional 1">
+        <h3>Ana Paula</h3>
+        <p>Psicóloga infantil e educadora emocional</p>
+      </div>
+
+      <div class="prof-card">
+        <img src="imagens/prof2.jpg" alt="Profissional 2">
+        <h3>Lucas Martins</h3>
+        <p>Mentor de carreira e desenvolvimento pessoal</p>
+      </div>
+
+      <div class="prof-card">
+        <img src="imagens/prof3.jpg" alt="Profissional 3">
+        <h3>Fernanda Souza</h3>
+        <p>Especialista em aprendizagem criativa</p>
+      </div>
+    </section>
+
+    <!-- ELEMENTO INTERATIVO -->
+    <section class="agendamento">
+      <h2>Agende sua Sessão</h2>
+      <p>Escolha um profissional e uma data para ver os horários disponíveis.</p>
+
+      <div class="agendamento-form">
+        <label for="profissional">Profissional:</label>
+        <select id="profissional">
+          <option value="">Selecione</option>
+          <option value="ana">Ana Paula</option>
+          <option value="lucas">Lucas Martins</option>
+          <option value="fernanda">Fernanda Souza</option>
+        </select>
+
+        <label for="data">Data:</label>
+        <input type="date" id="data">
+
+        <button id="verHorarios">Ver Horários</button>
+      </div>
+
+      <div class="horarios" id="listaHorarios">
+        <!-- Horários serão exibidos aqui -->
+      </div>
+    </section>
+  </main>
+
+       <!-- RODAPÉ -->
+    <footer class="rodape">
+        <div class="rodape-container">
+            <div class="rodape-social">
+                <h3>Siga-nos</h3>
+                <div class="icones-sociais">
+                    <a href="#"><img src="imagens/facebook.png" alt="Facebook"></a>
+                    <a href="#"><img src="imagens/instagram.png" alt="Instagram"></a>
+                    <a href="#"><img src="imagens/linkedin.png" alt="LinkedIn"></a>
+                    <a href="#"><img src="imagens/youtube.png" alt="YouTube"></a>
+                </div>
+            </div>
+
+            <div class="rodape-parcerias">
+                <h3>Parcerias</h3>
+                <div class="logos-parcerias">
+                    <img src="imagens/parceiro1.png" alt="Parceiro 1">
+                    <img src="imagens/parceiro2.png" alt="Parceiro 2">
+                    <img src="imagens/parceiro3.png" alt="Parceiro 3">
+                </div>
+            </div>
+        </div>
+
+        <div class="rodape-copy">
+            <p>© 2025 ConectaTech — Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script/profissio.js"></script>
+</body>
+</html>

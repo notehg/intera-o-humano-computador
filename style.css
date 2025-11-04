@@ -1,0 +1,340 @@
+body {
+    margin: 0;
+    font-family: "PT Serif", serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    background-color: #fff;
+    padding: 10px 0;
+    margin: 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #303841;
+}
+
+.logo {
+    height: 80px;
+    width: 70px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+.conteudo-principal {
+    padding: 60px 20px;
+}
+
+.paragraph_h01 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+.paragraph_p01 {
+    font-size: 1.1em;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.botoes {
+    margin: 30px 0;
+}
+
+.bt01 {
+    background-color: #ff0000;
+    border: none;
+    color: #000000;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+.bt01 a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: 600;
+}
+
+
+.bt01:hover {
+    background-color: #cc0000;
+}
+
+.p-1{
+    display: flex;
+}
+
+.img-01{
+    height: 300px;
+    width: 350px;
+}
+
+.p2 {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.paragraph_h02 {
+  color: #000000;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+/* Texto que muda com o slide */
+.rout_text {
+  max-width: 900px;
+  margin: 0 auto 40px auto;
+  text-align: center;
+  line-height: 1.6;
+  color: #333;
+  min-height: 160px; /* reserva espaço para o texto */
+  transition: opacity 0.4s ease;
+}
+
+.rout_text h3 {
+  font-size: 1.4em;
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+/* Carrossel */
+.carrossel {
+  position: relative;
+  width: 80%;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.slides {
+  display: none;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.slides.active {
+  display: block;
+}
+
+/* Miniaturas */
+.divisao {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+  gap: 10px;
+}
+
+.opac {
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.3s;
+}
+
+.opac:hover,
+.opac.active {
+  opacity: 1;
+}
+
+.demo {
+  width: 130px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 5px;
+  border: 2px solid transparent;
+}
+
+.opac.active .demo {
+  border: 2px solid #0077ff;
+}
+
+
+.somos{
+    display: flex;
+}
+
+.paragraph_h03{
+    font-size: 30px;;
+}
+
+.paragraph_p03{
+    font-size: 20px ;
+}
+
+.flex-img1{
+    display: flex;
+    width: 120px;
+    height: 200px;
+    margin-left: 100px;
+}
+
+.missao{
+    display: flex;
+}
+
+.flex-img2{
+    display: flex;
+    width: 300px;
+    height: 350px;
+}
+
+.paragraph_h04{
+    font-size: 30px;
+}
+.paragraph_p04{
+    font-size: 20px;
+    margin-left: 35px;
+}
+
+/* ============================= */
+/* MOBILE - telas até 768px */
+/* ============================= */
+@media (max-width: 768px) {
+
+  /* BODY */
+  body {
+    font-size: 16px;
+  }
+
+  /* NAVBAR */
+  .navbar ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+  }
+
+  .navbar li {
+    width: 100%;
+    text-align: center;
+  }
+
+  .logo {
+    height: 60px;
+    width: 55px;
+  }
+
+  .navbar a {
+    font-size: 1em;
+  }
+
+  /* BOTOES PRINCIPAIS */
+  .botoes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0;
+  }
+
+  .bt01 {
+    width: 80%;
+    margin: 10px 0;
+    font-size: 1em;
+  }
+
+  /* SEÇÃO DE BOAS-VINDAS */
+  .p-1 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .paragraph_p01 {
+    font-size: 1em;
+    margin: 10px auto;
+    padding: 0 15px;
+  }
+
+  .img-01 {
+    width: 80%;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  .paragraph_h01 {
+    font-size: 1.5em;
+  }
+
+  /* SEÇÃO DE PLATAFORMAS */
+  .rout_text {
+    max-width: 95%;
+    padding: 0 10px;
+    font-size: 0.95em;
+  }
+
+  .rout_text h3 {
+    font-size: 1.2em;
+  }
+
+  .rout_text p {
+    font-size: 0.9em;
+  }
+
+  /* CARROSSEL */
+  .carrossel {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .slides {
+    height: 220px;
+    border-radius: 8px;
+  }
+
+  .divisao {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .demo {
+    width: 90px;
+    height: 60px;
+  }
+
+  /* QUEM SOMOS E MISSÃO */
+  .somos, .missao {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .flex-img1{
+    content: url(imagens/aula.PNG);
+    width: 40%;
+    height: auto;
+    margin: 15px 0;
+  }
+
+.flex-img2 {
+    width: 40%;
+    height: auto;
+    margin: 15px 0;
+  }
+
+  .paragraph_h03, .paragraph_h04 {
+    font-size: 1.4em;
+  }
+
+  .paragraph_p03, .paragraph_p04 {
+    font-size: 1em;
+    margin: 10px;
+  }
+}
